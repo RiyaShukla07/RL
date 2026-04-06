@@ -2,8 +2,6 @@
 
 <img src="./images/flappy_bird_demp.gif" width="250">
 
-7 mins version: [DQN for flappy bird](https://www.youtube.com/watch?v=THhUXIhjkCM)
-
 ## Overview
 This project follows the description of the Deep Q Learning algorithm described in Playing Atari with Deep Reinforcement Learning [2] and shows that this learning algorithm can be further generalized to the notorious Flappy Bird.
 
@@ -15,7 +13,6 @@ This project follows the description of the Deep Q Learning algorithm described 
 
 ## How to Run?
 ```
-git clone https://github.com/yenchenlin1994/DeepLearningFlappyBird.git
 cd DeepLearningFlappyBird
 python deep_q_network.py
 ```
@@ -23,9 +20,6 @@ python deep_q_network.py
 ## What is Deep Q-Network?
 It is a convolutional neural network, trained with a variant of Q-learning, whose input is raw pixels and whose output is a value function estimating future rewards.
 
-For those who are interested in deep reinforcement learning, I highly recommend to read the following post:
-
-[Demystifying Deep Reinforcement Learning](http://www.nervanasys.com/demystifying-deep-reinforcement-learning/)
 
 ## Deep Q-Network Algorithm
 
@@ -107,9 +101,5 @@ INITIAL_EPSILON = 0.1
 
 [3] Kevin Chen. **Deep Reinforcement Learning for Flappy Bird** [Report](http://cs229.stanford.edu/proj2015/362_report.pdf) | [Youtube result](https://youtu.be/9WKBzTUsPKc)
 
-## Disclaimer
-This work is highly based on the following repos:
 
-1. [sourabhv/FlapPyBird] (https://github.com/sourabhv/FlapPyBird)
-2. [asrivat1/DeepLearningVideoGames](https://github.com/asrivat1/DeepLearningVideoGames)
 
